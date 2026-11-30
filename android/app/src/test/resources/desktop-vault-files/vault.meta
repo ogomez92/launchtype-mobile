@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "kdf": "argon2id",
+  "m_cost": 8,
+  "t_cost": 1,
+  "p_cost": 1,
+  "salt": "CWhHlUg4OSbftSjuAk26dg==",
+  "wrapped_key": "l5/9Qy3ot4wmxbvKjZEcDiN8/C/67V3bYdbwwJ+tRhkMt+I4TgcdtlacBbH2I57sJAt6roY+y4GFxS8L"
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Notification sounds are served to the system straight from the
+     user-visible Documents/sounds folder, so a swapped file takes effect
+     without the app having to copy it anywhere. -->
+<paths>
+    <files-path name="documents" path="Documents/" />
+</paths>
